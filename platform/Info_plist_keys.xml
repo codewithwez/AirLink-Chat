@@ -1,0 +1,16 @@
+<!-- Paste inside <dict> in ios/Runner/Info.plist -->
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>Air Link Chat uses Bluetooth to chat with nearby phones without internet.</string>
+<key>NSBluetoothPeripheralUsageDescription</key>
+<string>Air Link Chat uses Bluetooth to chat with nearby phones without internet.</string>
+<key>NSCameraUsageDescription</key>
+<string>AirLink Chat uses the camera to scan contact QR codes.</string>
+<key>NSMicrophoneUsageDescription</key>
+<string>AirLink Chat uses the microphone to record voice notes.</string>
+<key>UIBackgroundModes</key>
+<array><string>bluetooth-central</string><string>bluetooth-peripheral</string></array>
+<!-- No Podfile change is needed for Bluetooth: permission_handler is not used on iOS. -->
+
+<!-- App name shown under the icon: in the same Info.plist set -->
+<key>CFBundleDisplayName</key>
+<string>Air Link Chat</string>

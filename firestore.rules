@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Public key directory. Only the owner (same anonymous auth uid) can change a profile.
+    match /profiles/{id} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null && request.resource.data.uid == request.auth.uid;
+      allow update: if request.auth != null && resource.data.uid == request.auth.uid
+                    && request.resource.data.uid == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+
+    // Mailbox per recipient. The path itself names the recipient, so the rule never
+    // depends on document contents: only the profile owner can read/delete this inbox.
+    match /inbox/{recipient}/msgs/{msgId} {
+      allow create: if request.auth != null
+                    && request.resource.data.to == recipient
+                    && request.resource.data.keys().hasAll(['to','from','k','ct','ts'])
+                    && request.resource.data.ct is string
+                    && request.resource.data.k is string
+                    && (
+                      (request.resource.data.k == 'v'
+                        && request.resource.data.ct.size() <= 50000)
+                      || (request.resource.data.k != 'v'
+                        && request.resource.data.ct.size() < 4000)
+                    );
+      allow read, delete: if request.auth != null
+          && get(/databases/$(database)/documents/profiles/$(recipient)).data.uid == request.auth.uid;
+    }
+  }
+}

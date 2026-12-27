@@ -1,0 +1,34 @@
+name: air_link_chat
+description: Air Link Chat - offline-first Bluetooth mesh chat with Firebase fallback (mobile computing project).
+publish_to: 'none'
+version: 1.0.0+3
+environment:
+  sdk: '>=3.7.0 <4.0.0'
+  flutter: '>=3.29.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  bluetooth_low_energy: ^6.2.1
+  permission_handler: ^12.0.1
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  flutter_secure_storage: ^9.2.2
+  cryptography: ^2.7.0
+  wakelock_plus: ^1.2.8
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.5.1
+  record: ^6.0.0
+  audioplayers: ^6.1.0
+  path_provider: ^2.1.5
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  sqflite_common_ffi: ^2.3.7 # runs the database tests on your computer
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/
