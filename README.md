@@ -35,6 +35,22 @@ Other views:
 
 The [loading artwork](assets/branding/airlink_loading_screen.png) and [app icon](assets/branding/airlink_app_icon.png) are in `assets/branding/`.
 
+## App screenshots
+
+Real-device captures, with personal names, IDs, and message text anonymized for privacy.
+
+| Startup | Messages | Nearby |
+|---|---|---|
+| <img src="assets/screenshots/startup-splash.png" alt="AirLink Chat startup screen" width="180"> | <img src="assets/screenshots/messages.png" alt="Messages screen" width="180"> | <img src="assets/screenshots/nearby.png" alt="Nearby BLE screen" width="180"> |
+
+| Everyone chat | Contacts | Settings |
+|---|---|---|
+| <img src="assets/screenshots/everyone-chat.png" alt="Everyone public chat" width="180"> | <img src="assets/screenshots/contacts.png" alt="Saved contacts screen" width="180"> | <img src="assets/screenshots/settings.png" alt="Settings screen" width="180"> |
+
+| Offline queue |
+|---|
+| <img src="assets/screenshots/offline-queue.png" alt="Offline queued messages" width="180"> |
+
 ## Demo walkthrough
 
 See [DEMO.md](DEMO.md) for step-by-step walkthroughs of first launch, offline BLE chat, multi-hop relay, private messaging, offline queue/reconnect, Firebase fallback, contacts/QR, voice notes, and data management.

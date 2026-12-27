@@ -85,19 +85,18 @@ This demo requires Firebase configured on both phones and internet access.
 
 **Expected:** local history remains after normal app restarts. Clear chat affects the selected local conversation. Wipe all data deletes local messages, contacts, and identity keys; it also attempts to delete the Firebase profile.
 
-## 10. Screens to show in a presentation
+## 10. Screenshot gallery
 
-Suggested screen sequence:
+These are real-device captures. Personal names, AirLink IDs, and message text have been anonymized for privacy.
 
-1. Branded loading artwork, followed by the Messages dashboard.
-2. Messages with conversation search and queue filter.
-3. Nearby with scan status, radar, and connected/discovered peers.
-4. Channels showing Everyone and Contacts.
-5. A public thread and a private thread with delivery state.
-6. Contacts with a revealed ID and Message/Remove actions.
-7. Share QR and Scan contact QR.
-8. Settings with AirLink ID, nickname, contact options, and About.
-9. A voice note recording or playback.
-10. An offline queued message before and after the peer reconnects.
+| Startup | Messages | Nearby |
+|---|---|---|
+| ![AirLink Chat startup screen](assets/screenshots/startup-splash.png) | ![Messages screen](assets/screenshots/messages.png) | ![Nearby BLE screen](assets/screenshots/nearby.png) |
 
-Use screenshots captured from a real device for presentation material; the repository contains app branding artwork but no fabricated device screenshots.
+| Everyone chat | Contacts | Settings |
+|---|---|---|
+| ![Everyone public chat](assets/screenshots/everyone-chat.png) | ![Saved contacts screen](assets/screenshots/contacts.png) | ![Settings screen](assets/screenshots/settings.png) |
+
+| Offline queue |
+|---|
+| ![Offline queued messages](assets/screenshots/offline-queue.png) |
