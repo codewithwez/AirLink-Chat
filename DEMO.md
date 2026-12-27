@@ -91,12 +91,12 @@ These are real-device captures. Personal names, AirLink IDs, and message text ha
 
 | Startup | Messages | Nearby |
 |---|---|---|
-| ![AirLink Chat startup screen](assets/screenshots/startup-splash.png) | ![Messages screen](assets/screenshots/messages.png) | ![Nearby BLE screen](assets/screenshots/nearby.png) |
+| <img src="assets/screenshots/startup-splash.png" alt="AirLink Chat startup screen" width="180"> | <img src="assets/screenshots/messages.png" alt="Messages screen" width="180"> | <img src="assets/screenshots/nearby.png" alt="Nearby BLE screen" width="180"> |
 
 | Everyone chat | Contacts | Settings |
 |---|---|---|
-| ![Everyone public chat](assets/screenshots/everyone-chat.png) | ![Saved contacts screen](assets/screenshots/contacts.png) | ![Settings screen](assets/screenshots/settings.png) |
+| <img src="assets/screenshots/everyone-chat.png" alt="Everyone public chat" width="180"> | <img src="assets/screenshots/contacts.png" alt="Saved contacts screen" width="180"> | <img src="assets/screenshots/settings.png" alt="Settings screen" width="180"> |
 
 | Offline queue |
 |---|
-| ![Offline queued messages](assets/screenshots/offline-queue.png) |
+| <img src="assets/screenshots/offline-queue.png" alt="Offline queued messages" width="180"> |
